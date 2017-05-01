@@ -1,5 +1,4 @@
-# GitHub Desktopを使用してUnityを同期しよう  
-  Unityで誰かの変更を見たりプレイしたりしたい場合、GitHubDesktopを使うと便利です。
+Unityで誰かの変更を見たりプレイしたりしたい場合、GitHubDesktopを使うと便利です。
 
 ## GitHub Desktop  
 ### ①リポジトリをクローンする。  
