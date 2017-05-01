@@ -9,6 +9,7 @@
   * [キャラクター](キャラクター)
 * 制作ツール
   * [GithubDesktop](GitHubDesktopを使用してUnityを同期しよう)
-  * [ステージギミック](EclairCueMakerでステージギミックを作成しよう)
+  * [ステージギミック](EclairCueMakerでステージギミックを作ろう)
+  * [カットシーン](EclairCueMakerでカットシーンを作ろう)
 * [スクリプトリファレンス](スクリプトリファレンス)
   * [逆引き](逆引き)
